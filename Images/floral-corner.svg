@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320">
+  <defs>
+    <g id="rose" fill="#FFFBE8" stroke="#F3A4B5" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M-15-2c-4-7 0-13 7-13 4-6 12-5 15 0 8-1 12 5 10 11 4 6 0 12-6 13-3 6-12 8-17 3-7 1-12-5-9-14Z"/>
+      <path d="M-11-3c0-6 6-9 10-7 5-4 11-1 11 4 4 4 2 9-3 11-2 5-9 5-12 1-5 0-8-4-6-9Z"/>
+      <path d="M-5-3c1-5 8-5 10-1 3 4-1 8-5 7-3 0-5-2-5-6Z"/>
+    </g>
+  </defs>
+  <g fill="none" stroke="#59910F" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M0 35C25 35 33 51 58 51S92 21 117 21s33 30 58 30 33-30 58-30 30 18 48 18c11 0 15 5 15 16 0 19-16 24-16 46s24 29 24 52-24 30-24 53 24 29 24 52-12 32-12 62"/>
+    <path d="M29 45C20 42 15 35 15 28c9 1 14 7 14 17ZM43 50c-3 9-10 15-18 14 2-9 9-14 18-14ZM77 44c1-10 7-16 16-16-1 9-7 15-16 16ZM94 32c-8-2-12-8-12-15 7 2 12 7 12 15ZM139 28c2-9 9-15 17-14-2 9-8 14-17 14ZM153 40c-2 9-8 15-17 15 2-9 8-14 17-15ZM196 42c1-10 7-16 16-16-1 9-6 15-16 16ZM213 29c-7-3-11-9-10-16 7 3 11 8 10 16ZM253 27c3-9 9-14 17-13-2 8-9 13-17 13ZM265 40c-2 9-9 14-17 14 2-8 8-14 17-14Z"/>
+    <path d="M284 78c-9-3-14-10-13-18 8 2 13 9 13 18ZM280 120c-9-2-15-9-14-17 9 2 14 8 14 17ZM296 136c8-4 13-11 11-19-8 3-12 10-11 19ZM296 175c-9-2-15-9-14-17 9 2 14 8 14 17ZM281 197c8-4 13-11 11-19-8 3-12 10-11 19ZM285 230c-9-2-15-9-14-17 9 2 14 8 14 17ZM301 247c8-4 13-11 11-19-8 3-12 10-11 19ZM295 291c-9-2-15-9-14-17 9 2 14 8 14 17Z"/>
+  </g>
+  <use href="#rose" transform="translate(58 51) scale(.8)"/>
+  <use href="#rose" transform="translate(117 21) scale(.8)"/>
+  <use href="#rose" transform="translate(175 51) scale(.75)"/>
+  <use href="#rose" transform="translate(233 21) scale(.8)"/>
+  <use href="#rose" transform="translate(280 101) scale(.8)"/>
+  <use href="#rose" transform="translate(304 153) scale(.75)"/>
+  <use href="#rose" transform="translate(280 206) scale(.8)"/>
+  <use href="#rose" transform="translate(304 258) scale(.75)"/>
+</svg>
