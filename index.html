@@ -7,13 +7,15 @@
   <meta name="description" content="Celebrate the wedding of Ryan and Kelsey.">
   <title>Ryan &amp; Kelsey | Our Wedding</title>
   <link rel="stylesheet" href="styles.css">
+  <script src="menu.js" defer></script>
   <script src="countdown.js" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header">
     <a class="site-name" href="index.html">Ryan &amp; Kelsey</a>
-    <nav aria-label="Main navigation">
+    <button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="main-navigation" hidden><span></span><span></span><span></span></button>
+    <nav id="main-navigation" aria-label="Main navigation">
       <a href="index.html" aria-current="page">Home</a>
       <a href="schedule.html">Schedule</a>
       <a href="gift-registry.html">Gift Registry</a>
@@ -26,8 +28,8 @@
   <main id="main">
     <div id="home" class="home">
       <div class="photo-banner">
-        <img class="photo photo-main" src="Images/DSC_5170.jpg" alt="Ryan proposing to Kelsey outdoors">
-        <img class="photo photo-secondary" src="Images/DSC_5418.jpg" alt="A close-up of Kelsey's engagement ring">
+        <img class="photo photo-main" src="Images/DSC_5170.jpg" srcset="Images/homepage-main-mobile.jpg 1200w, Images/DSC_5170.jpg 4016w" sizes="(max-width: 600px) 60vw, 100vw" alt="Ryan proposing to Kelsey outdoors">
+        <img class="photo photo-secondary" src="Images/DSC_5418.jpg" srcset="Images/gallery/DSC_5418.jpg 1280w, Images/DSC_5418.jpg 1943w" sizes="(max-width: 600px) 40vw, 33vw" alt="A close-up of Kelsey's engagement ring">
       </div>
 
       <section class="announcement" aria-labelledby="couple-names">

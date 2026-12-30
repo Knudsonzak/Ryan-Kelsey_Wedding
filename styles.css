@@ -16,6 +16,7 @@ a { color: inherit; }
 .skip-link:focus { top: 1rem; }
 .site-header { text-align: center; padding: 26px 20px 24px; }
 .site-name { display: inline-block; font-size: 24px; font-weight: 300; letter-spacing: .07em; text-transform: uppercase; text-decoration: none; }
+.menu-toggle { display: none; }
 .site-header nav { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: clamp(8px, 2vw, 28px); margin-top: 18px; }
 .site-header nav a { position: relative; justify-self: center; padding: 0 3px 10px; color: #20372a; font-size: 19px; font-weight: 500; text-decoration: none; }
 .site-header nav a::after { content: ""; position: absolute; right: 3px; bottom: 0; left: 3px; height: 2px; background: #f3a4b5; transform: scaleX(0); transition: transform 200ms ease; }
@@ -77,15 +78,25 @@ a { color: inherit; }
 .gallery-card img { display: block; width: 100%; height: auto; background: #e8e2d4; }
 .gallery-signoff { margin: 35px 0 0; color: #875a68; font-size: 24px; font-style: italic; }
 @media (max-width: 900px) {
+  .site-header nav a { display: flex; align-items: center; justify-content: center; justify-self: stretch; min-height: 44px; padding: 6px 1px; font-size: clamp(15px, 4vw, 17px); line-height: 1.2; white-space: nowrap; }
+  .registry-link { display: inline-flex; align-items: center; min-height: 44px; }
   .gallery-grid { columns: 2; }
 }
+@media (max-width: 700px) {
+  .site-header { display: grid; grid-template-columns: 44px minmax(0, 1fr) 44px; align-items: center; padding: 14px 20px; }
+  .site-name { grid-column: 2; }
+  .menu-toggle:not([hidden]) { display: flex; grid-column: 3; flex-direction: column; align-items: center; justify-content: center; gap: 5px; width: 44px; height: 44px; padding: 0; border: 0; background: transparent; color: inherit; cursor: pointer; }
+  .menu-toggle span { width: 22px; height: 2px; background: currentColor; }
+  .site-header nav { grid-column: 1 / -1; }
+  .site-header nav { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 4px 8px; }
+  .menu-toggle:not([hidden]) + nav { grid-template-columns: 1fr; gap: 0; max-height: 0; margin-top: 0; overflow: hidden; opacity: 0; visibility: hidden; transition: max-height 260ms ease, opacity 200ms ease, visibility 0s linear 260ms; }
+  .menu-toggle:not([hidden]) + nav a:first-child { margin-top: 12px; border-top: 1px solid #dcd7c7; }
+  .menu-toggle:not([hidden])[aria-expanded="true"] + nav { max-height: var(--menu-height); opacity: 1; visibility: visible; transition: max-height 260ms ease, opacity 200ms ease, visibility 0s; }
+}
 @media (max-width: 600px) {
-  .site-header { padding-top: 22px; }
   .site-name { font-size: 21px; }
-  .site-header nav { grid-template-columns: repeat(3, minmax(0, 1fr)); margin-top: 13px; }
-  .site-header nav a { font-size: 17px; }
   .photo-banner { height: 330px; grid-template-columns: 3fr 2fr; }
-  .announcement { padding: 55px 20px 65px; }
+  .announcement { padding: 55px 35px 65px; }
   .announcement h1 { font-size: 52px; }
   .wedding-date { margin-top: 40px; }
   .page-content { padding: 55px 20px 80px; }
@@ -99,5 +110,5 @@ a { color: inherit; }
   .gallery-grid { columns: 1; }
 }
 @media (prefers-reduced-motion: reduce) {
-  .site-header nav a::after { transition: none; }
+  .site-header nav a::after, .menu-toggle:not([hidden]) + nav { transition: none; }
 }
