@@ -79,6 +79,8 @@ a { color: inherit; }
 .gallery-signoff { margin: 35px 0 0; color: #875a68; font-size: 24px; font-style: italic; }
 @media (max-width: 900px) {
   .site-header nav a { display: flex; align-items: center; justify-content: center; justify-self: stretch; min-height: 44px; padding: 6px 1px; font-size: clamp(15px, 4vw, 17px); line-height: 1.2; white-space: nowrap; }
+  .site-header nav a::after { display: none; }
+  .site-header nav a:hover, .site-header nav a:focus-visible { text-decoration: underline; text-decoration-color: #f3a4b5; text-decoration-thickness: 2px; text-underline-offset: .45em; }
   .registry-link { display: inline-flex; align-items: center; min-height: 44px; }
   .gallery-grid { columns: 2; }
 }
