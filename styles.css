@@ -110,5 +110,5 @@ a { color: inherit; }
   .gallery-grid { columns: 1; }
 }
 @media (prefers-reduced-motion: reduce) {
-  .site-header nav a::after, .menu-toggle:not([hidden]) + nav { transition: none; }
+  .site-header nav a::after, .menu-toggle:not([hidden]) + nav, .menu-toggle:not([hidden])[aria-expanded="true"] + nav { transition: none; }
 }
