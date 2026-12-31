@@ -103,13 +103,19 @@ a { color: inherit; }
   .wedding-date { margin-top: 40px; }
   .page-content { padding: 55px 20px 80px; }
   .registry-grid { grid-template-columns: 1fr; max-width: 400px; margin: 40px auto 0; }
-  .gallery-page { padding: 55px 20px 80px; }
-  .gallery-heading { margin-top: 55px; }
-  .gallery-grid { column-gap: 16px; }
-  .gallery-card { margin-bottom: 16px; }
-}
-@media (max-width: 420px) {
-  .gallery-grid { columns: 1; }
+  .gallery-page { padding: 40px 16px 64px; }
+  .gallery-kicker { margin-bottom: 16px; line-height: 1.6; }
+  .gallery-page h1 { font-size: clamp(38px, 11.5vw, 52px); }
+  .gallery-page h1 em { display: block; }
+  .gallery-heading { margin-top: 36px; }
+  .gallery-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; margin-top: 16px; }
+  .gallery-card { display: block; margin: 0; }
+  .gallery-card img { height: auto; aspect-ratio: 3 / 4; object-fit: cover; }
+  /* First, last, and the two landscape photos span both columns so no row is left half empty. */
+  .gallery-card:first-child, .gallery-card:nth-child(n+10) { grid-column: 1 / -1; }
+  .gallery-card:first-child img, .gallery-card:last-child img { aspect-ratio: 4 / 5; }
+  .gallery-card:nth-child(10) img, .gallery-card:nth-child(11) img { aspect-ratio: 3 / 2; }
+  .gallery-signoff { margin-top: 32px; font-size: 22px; }
 }
 @media (prefers-reduced-motion: reduce) {
   .site-header nav a::after, .menu-toggle:not([hidden]) + nav, .menu-toggle:not([hidden])[aria-expanded="true"] + nav { transition: none; }
