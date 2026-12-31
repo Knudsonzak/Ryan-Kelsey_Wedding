@@ -64,6 +64,12 @@ a { color: inherit; }
 .registry-link { display: inline-block; padding: 10px 16px; border: 1px solid #9a6b79; color: #304539; font-size: 17px; text-decoration: none; }
 .registry-link:hover, .registry-link:focus-visible { background: #304539; border-color: #304539; color: #fff; }
 .registry-link span { margin-left: 8px; }
+.registry-claim { display: flex; align-items: center; gap: 10px; min-height: 44px; margin-top: 10px; font-size: 18px; cursor: pointer; }
+.registry-claim input { width: 20px; height: 20px; margin: 0; accent-color: #304539; cursor: inherit; }
+.registry-card.is-claimed .registry-image, .registry-card.is-claimed h2 { opacity: .45; }
+.registry-hint { margin: 14px 0 0; font-size: 18px; font-style: italic; }
+.registry-status { margin: 12px 0 0; color: #875a68; font-size: 17px; }
+.registry-status:empty { margin: 0; }
 .registry-note { margin: 28px 0 0; font-size: 16px; font-style: italic; }
 .gallery-page { max-width: 1320px; padding: 80px 5% 110px; }
 .gallery-intro { max-width: 720px; margin: 0 auto; }
