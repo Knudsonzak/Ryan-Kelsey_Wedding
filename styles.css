@@ -88,6 +88,28 @@ a { color: inherit; }
 .registry-status { margin: 12px 0 0; color: #875a68; font-size: 17px; }
 .registry-status:empty { margin: 0; }
 .registry-note { margin: 28px 0 0; font-size: 16px; font-style: italic; }
+.registry-page { max-width: 1080px; }
+.registry-intro { max-width: 700px; margin: 0 auto; }
+.registry-kicker { margin: 0 0 18px; color: #875a68; font-family: Arial, sans-serif; font-size: 10px; letter-spacing: .18em; line-height: 1.5; }
+.registry-page h1 em, .registry-feature h2 em, .registry-shipping h2 em { color: #875a68; font-weight: 300; }
+.registry-feature { display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1fr); grid-template-areas: "photo content"; align-items: center; gap: clamp(40px, 7vw, 90px); max-width: 880px; margin: 70px auto 0; }
+.registry-feature-content { grid-area: content; text-align: left; }
+.registry-feature h2 { margin: 0; font-size: clamp(38px, 4vw, 54px); font-weight: 300; line-height: 1.05; }
+.registry-feature-content > p:not(.registry-kicker) { max-width: 420px; margin: 22px 0 0; font-size: 21px; line-height: 1.5; }
+.registry-feature .registry-overview-link { justify-content: center; min-height: 50px; margin-top: 28px; padding: 13px 22px; background: #304539; border-color: #304539; color: #fffdf4; font-size: 19px; }
+.registry-feature .registry-overview-link:hover, .registry-feature .registry-overview-link:focus-visible { background: #875a68; border-color: #875a68; }
+.registry-feature .registry-overview-link:focus-visible { outline: 2px solid #304539; outline-offset: 3px; }
+.registry-feature-content > p.registry-hint { color: #536559; font-size: 17px; }
+.registry-photo { grid-area: photo; margin: 0; }
+.registry-photo img { display: block; width: 100%; height: auto; border-radius: 50% 50% 0 0 / 33% 33% 0 0; }
+.registry-photo figcaption { margin-top: 14px; color: #875a68; font-family: Arial, sans-serif; font-size: 10px; letter-spacing: .16em; line-height: 1.5; }
+.registry-shipping { max-width: 880px; margin: 80px auto 0; padding: 40px 0; border-top: 1px solid #dcd7c7; border-bottom: 1px solid #dcd7c7; text-align: center; }
+.registry-shipping h2 { margin: 0; font-size: clamp(32px, 3vw, 42px); font-weight: 300; }
+.registry-shipping h2::after { content: ""; display: block; width: 48px; height: 1px; margin: 18px auto; background: #d99aab; }
+.registry-shipping-details > p { margin: 0; font-size: 19px; }
+.registry-shipping .registry-address { display: flex; justify-content: center; margin: 18px 0 0; font-size: 21px; font-style: normal; line-height: 1.5; }
+.registry-address span { padding: 0 20px; }
+.registry-address span + span { border-left: 1px solid #d99aab; }
 .gallery-page { max-width: 1320px; padding: 80px 5% 110px; }
 .gallery-intro { max-width: 720px; margin: 0 auto; }
 .gallery-kicker, .gallery-heading { font-family: Arial, sans-serif; font-size: 10px; font-weight: 400; letter-spacing: .18em; }
@@ -117,6 +139,8 @@ a { color: inherit; }
   .menu-toggle:not([hidden]) + nav { grid-template-columns: 1fr; gap: 0; max-height: 0; margin-top: 0; overflow: hidden; opacity: 0; visibility: hidden; transition: max-height 260ms ease, opacity 200ms ease, visibility 0s linear 260ms; }
   .menu-toggle:not([hidden]) + nav a:first-child { margin-top: 12px; border-top: 1px solid #dcd7c7; }
   .menu-toggle:not([hidden])[aria-expanded="true"] + nav { max-height: var(--menu-height); opacity: 1; visibility: visible; transition: max-height 260ms ease, opacity 200ms ease, visibility 0s; }
+  .registry-shipping .registry-address { flex-direction: column; }
+  .registry-address span + span { border-left: 0; }
 }
 @media (max-width: 600px) {
   .site-name { font-size: 21px; }
@@ -128,6 +152,13 @@ a { color: inherit; }
   .rsvp-frame { margin: 32px -20px 0; padding: 0; border: 0; box-shadow: none; }
   .faq-details { margin-top: 36px; }
   .registry-grid { grid-template-columns: 1fr; max-width: 400px; margin: 40px auto 0; }
+  .registry-page { padding-top: 45px; }
+  .registry-feature { grid-template-columns: minmax(0, 1fr); grid-template-areas: "content" "photo"; gap: 42px; max-width: 400px; margin-top: 50px; }
+  .registry-feature-content { text-align: center; }
+  .registry-feature-content > p:not(.registry-kicker) { margin-right: auto; margin-left: auto; }
+  .registry-feature .registry-overview-link { max-width: 100%; }
+  .registry-photo { max-width: 320px; margin: 0 auto; }
+  .registry-shipping { margin-top: 55px; padding: 32px 0; }
   .gallery-page { padding: 40px 16px 64px; }
   .gallery-kicker { margin-bottom: 16px; line-height: 1.6; }
   .gallery-page h1 { font-size: clamp(38px, 11.5vw, 52px); }
