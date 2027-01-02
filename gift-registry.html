@@ -7,7 +7,6 @@
   <title>Gift Registry | Ryan &amp; Kelsey</title>
   <link rel="stylesheet" href="styles.css">
   <script src="menu.js" defer></script>
-  <script src="registry.js" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -25,72 +24,194 @@
   </header>
   <main id="main" class="page-content">
     <h1>Gift Registry</h1>
-    <p class="page-intro">Nice way to say give me stuff</p>
-    <p class="registry-hint">Bought one of these? Check its box so nobody else gets it.</p>
-    <p class="registry-status" role="status"></p>
+    <p class="page-intro">Your presence is the best gift we could ask for. However, if you feel inclined to give us a gift, please consider contributing to our moving fund. There are also household items we are in need of as we move into our first home together.</p>
+    <p class="registry-address">Please send all items to:<br>312 Gan Way<br>Saint Johns, FL 32259<br>United States</p>
+    <p class="registry-hint">Please check our Amazon registry for current availability and purchase gifts through the registry to help avoid duplicates.</p>
+    <a class="registry-link registry-overview-link" href="https://www.amazon.com/wedding/guest-view/37RLP8T8QNT7Q" target="_blank" rel="noopener noreferrer">View the full Amazon registry <span aria-hidden="true">&rarr;</span><span class="visually-hidden"> (opens in a new tab)</span></a>
+    <svg class="registry-symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <symbol id="gift-kitchen" viewBox="0 0 300 240">
+        <ellipse cx="150" cy="195" rx="88" ry="9" fill="#d9d2c2"/>
+        <rect x="69" y="71" width="162" height="116" rx="10" fill="#fdfcf5" stroke="#aaa89d" stroke-width="3"/>
+        <rect x="83" y="85" width="112" height="78" rx="3" fill="#e1e2d8" stroke="#aaa89d" stroke-width="2"/>
+        <path d="M92 99h94M97 151h84" stroke="#9eaaa2" stroke-width="3"/>
+        <circle cx="213" cy="102" r="7" fill="#72836b"/><circle cx="213" cy="131" r="7" fill="#72836b"/>
+      </symbol>
+      <symbol id="gift-knives" viewBox="0 0 300 240">
+        <ellipse cx="150" cy="196" rx="86" ry="9" fill="#d9d2c2"/>
+        <path d="M92 101h116l-12 84h-92z" fill="#dfc5a1" stroke="#a27e5b" stroke-width="3"/>
+        <path d="M108 101l8-51m15 51 3-59m18 59V46m18 55 5-51m15 51 9-44" stroke="#72836b" stroke-width="9" stroke-linecap="round"/>
+        <path d="M107 123h87" stroke="#b5906a" stroke-width="3"/>
+      </symbol>
+      <symbol id="gift-baking" viewBox="0 0 300 240">
+        <ellipse cx="150" cy="196" rx="91" ry="9" fill="#d9d2c2"/>
+        <rect x="68" y="71" width="145" height="101" rx="5" fill="#e1e2d8" stroke="#9eaaa2" stroke-width="4"/>
+        <rect x="85" y="88" width="145" height="101" rx="5" fill="#fdfcf5" stroke="#9eaaa2" stroke-width="4"/>
+        <rect x="96" y="99" width="123" height="79" rx="2" fill="none" stroke="#d9d2c2" stroke-width="3"/>
+      </symbol>
+      <symbol id="gift-cookware" viewBox="0 0 300 240">
+        <ellipse cx="150" cy="196" rx="91" ry="9" fill="#d9d2c2"/>
+        <path d="M91 109h118v46q0 29-29 29h-60q-29 0-29-29z" fill="#fdfcf5" stroke="#9eaaa2" stroke-width="4"/>
+        <path d="M91 119H75q-15 0-15 12t15 12h16m118-24h16q15 0 15 12t-15 12h-16M84 105h132m-107-2q3-27 41-27t41 27m-41-29v-8" fill="none" stroke="#9eaaa2" stroke-width="4" stroke-linecap="round"/>
+      </symbol>
+      <symbol id="gift-table" viewBox="0 0 300 240">
+        <ellipse cx="150" cy="196" rx="92" ry="9" fill="#d9d2c2"/>
+        <circle cx="150" cy="124" r="65" fill="#fdfcf5" stroke="#aaa89d" stroke-width="3"/>
+        <circle cx="150" cy="124" r="46" fill="none" stroke="#d9d2c2" stroke-width="2"/>
+        <path d="M66 70v49m-8-49v30q0 14 8 14t8-14V70m-8 49v64M233 70q-15 17-11 48h11v65m0-113v48" fill="none" stroke="#9eaaa2" stroke-width="5" stroke-linecap="round"/>
+      </symbol>
+      <symbol id="gift-linens" viewBox="0 0 300 240">
+        <ellipse cx="150" cy="196" rx="91" ry="9" fill="#d9d2c2"/>
+        <rect x="65" y="138" width="170" height="48" rx="5" fill="#c8d0bb" stroke="#899882" stroke-width="3"/>
+        <rect x="78" y="100" width="152" height="40" rx="5" fill="#e8e2d4" stroke="#aaa89d" stroke-width="3"/>
+        <rect x="90" y="64" width="130" height="38" rx="5" fill="#fdfcf5" stroke="#aaa89d" stroke-width="3"/>
+        <path d="M85 153h130M98 113h110" stroke="#fffdf4" stroke-width="3"/>
+      </symbol>
+      <symbol id="gift-glasses" viewBox="0 0 300 240">
+        <ellipse cx="150" cy="196" rx="86" ry="9" fill="#d9d2c2"/>
+        <path d="M77 67h68l-5 109q-1 10-29 10t-29-10zM155 67h68l-5 109q-1 10-29 10t-29-10z" fill="#fdfcf5" stroke="#9eaaa2" stroke-width="3"/>
+        <path d="M87 78l3 79m75-79 3 79" stroke="#fff" stroke-width="4" stroke-linecap="round"/>
+      </symbol>
+      <symbol id="gift-utensils" viewBox="0 0 300 240">
+        <ellipse cx="150" cy="196" rx="86" ry="9" fill="#d9d2c2"/>
+        <path d="M101 117l-10-47q-3-18 10-18t10 18l-5 47m35 0V52m-12 0v25q0 15 12 15t12-15V52m28 65V62q0-12 10-12t10 12v55" fill="none" stroke="#9eaaa2" stroke-width="5" stroke-linecap="round"/>
+        <path d="M82 116h136l-13 67H95z" fill="#dfc5a1" stroke="#a27e5b" stroke-width="3"/>
+      </symbol>
+      <symbol id="gift-bed" viewBox="0 0 300 240">
+        <ellipse cx="150" cy="196" rx="91" ry="9" fill="#d9d2c2"/>
+        <path d="M70 181V79h160v102M64 181h172" fill="none" stroke="#a27e5b" stroke-width="5" stroke-linecap="round"/>
+        <rect x="82" y="109" width="136" height="65" rx="4" fill="#c8d0bb" stroke="#899882" stroke-width="3"/>
+        <rect x="92" y="98" width="49" height="27" rx="5" fill="#fdfcf5" stroke="#aaa89d" stroke-width="2"/>
+        <rect x="159" y="98" width="49" height="27" rx="5" fill="#fdfcf5" stroke="#aaa89d" stroke-width="2"/>
+      </symbol>
+      <symbol id="gift-mirror" viewBox="0 0 300 240">
+        <ellipse cx="150" cy="196" rx="75" ry="9" fill="#d9d2c2"/>
+        <path d="M104 180V97a46 46 0 0 1 92 0v83z" fill="#e1e8e1" stroke="#b5906a" stroke-width="5"/>
+        <path d="M119 107l37-37m-37 60 52-52" stroke="#fdfcf5" stroke-width="5" stroke-linecap="round"/>
+      </symbol>
+      <symbol id="gift-mat" viewBox="0 0 300 240">
+        <ellipse cx="150" cy="195" rx="91" ry="9" fill="#d9d2c2"/>
+        <rect x="58" y="91" width="184" height="92" rx="5" fill="#dfc5a1" stroke="#a27e5b" stroke-width="4"/>
+        <rect x="70" y="103" width="160" height="68" rx="2" fill="none" stroke="#b5906a" stroke-width="2"/>
+        <path d="M95 139h110M150 123v32" stroke="#a27e5b" stroke-width="3"/>
+      </symbol>
+      <symbol id="gift-fund" viewBox="0 0 300 240">
+        <ellipse cx="150" cy="196" rx="91" ry="9" fill="#d9d2c2"/>
+        <path d="M77 91l73-42 73 42v91H77z" fill="#e6d3ba" stroke="#a27e5b" stroke-width="3" stroke-linejoin="round"/>
+        <path d="M77 101l73 45 73-45M77 182l53-48m93 48l-53-48" fill="none" stroke="#a27e5b" stroke-width="3"/>
+        <path d="M150 123c-30-18-20-42 0-28 20-14 30 10 0 28z" fill="#d99aab"/>
+      </symbol>
+    </svg>
     <div class="registry-grid">
-      <article class="registry-card" data-gift="mug">
-        <div class="registry-image">
-          <svg viewBox="0 0 300 240" role="img" aria-labelledby="mug-title">
-            <title id="mug-title">Illustration of a white coffee mug</title>
-            <ellipse cx="145" cy="197" rx="80" ry="9" fill="#d9d2c2"/>
-            <path d="M197 96h20c35 0 35 62 0 62h-21" fill="none" stroke="#b3b0a5" stroke-width="12"/>
-            <path d="M83 79h122l-9 96c-1 16-15 22-52 22s-51-6-52-22z" fill="#fdfcf5" stroke="#aaa89d" stroke-width="2"/>
-            <ellipse cx="144" cy="79" rx="61" ry="10" fill="#fdfcf5" stroke="#aaa89d" stroke-width="2"/>
-            <ellipse cx="144" cy="80" rx="52" ry="5" fill="#ded8ca"/>
-          </svg>
-        </div>
+      <article class="registry-card">
+        <div class="registry-image"><svg viewBox="0 0 300 240" aria-hidden="true"><use href="#gift-fund"></use></svg></div>
         <div class="registry-card-content">
-          <h2>IKEA 365+ Mug</h2>
-          <p>White porcelain, 12 oz</p>
-          <a class="registry-link" href="https://www.ikea.com/us/en/p/ikea-365-mug-white-80278367/" target="_blank" rel="noopener noreferrer" aria-label="Shop IKEA 365+ mug at IKEA (opens in a new tab)">Shop at IKEA <span aria-hidden="true">&rarr;</span></a>
-          <label class="registry-claim"><input type="checkbox" autocomplete="off" disabled> Already purchased</label>
+          <h2>Moving Fund</h2>
+          <p>Contribute to our next chapter</p>
+          <a class="registry-link" href="https://www.amazon.com/wedding/guest-view/37RLP8T8QNT7Q" target="_blank" rel="noopener noreferrer">View on Amazon <span aria-hidden="true">&rarr;</span><span class="visually-hidden">: Moving Fund (opens in a new tab)</span></a>
         </div>
       </article>
-      <article class="registry-card" data-gift="wine-rack">
-        <div class="registry-image">
-          <svg viewBox="0 0 300 240" role="img" aria-labelledby="rack-title">
-            <title id="rack-title">Illustration of a wooden wine rack</title>
-            <ellipse cx="150" cy="206" rx="93" ry="8" fill="#d9d2c2"/>
-            <path d="M70 52h160v145H70z" fill="#dfc5a1" stroke="#a27e5b" stroke-width="3"/>
-            <path d="M82 65h136v119H82z" fill="#f0e9da"/>
-            <path d="M82 103h136M82 143h136M82 183h136" stroke="#b5906a" stroke-width="8"/>
-            <g fill="#72836b">
-              <ellipse cx="105" cy="91" rx="12" ry="10"/><ellipse cx="150" cy="91" rx="12" ry="10"/><ellipse cx="195" cy="91" rx="12" ry="10"/>
-              <ellipse cx="105" cy="131" rx="12" ry="10"/><ellipse cx="150" cy="131" rx="12" ry="10"/><ellipse cx="195" cy="131" rx="12" ry="10"/>
-              <ellipse cx="105" cy="171" rx="12" ry="10"/><ellipse cx="150" cy="171" rx="12" ry="10"/><ellipse cx="195" cy="171" rx="12" ry="10"/>
-            </g>
-            <g fill="#d7c8a9">
-              <circle cx="105" cy="91" r="4"/><circle cx="150" cy="91" r="4"/><circle cx="195" cy="91" r="4"/>
-              <circle cx="105" cy="131" r="4"/><circle cx="150" cy="131" r="4"/><circle cx="195" cy="131" r="4"/>
-              <circle cx="105" cy="171" r="4"/><circle cx="150" cy="171" r="4"/><circle cx="195" cy="171" r="4"/>
-            </g>
-          </svg>
-        </div>
+      <article class="registry-card">
+        <div class="registry-image"><img src="https://m.media-amazon.com/images/I/81Ogw0m4mHL._SR500,500_.jpg" alt="Cuisinart air fryer toaster oven" loading="lazy" decoding="async"></div>
         <div class="registry-card-content">
-          <h2>HUTTEN Wine Rack</h2>
-          <p>Solid wood, holds 9 bottles</p>
-          <a class="registry-link" href="https://www.ikea.com/us/en/p/hutten-9-bottle-wine-rack-solid-wood-70032451/" target="_blank" rel="noopener noreferrer" aria-label="Shop HUTTEN wine rack at IKEA (opens in a new tab)">Shop at IKEA <span aria-hidden="true">&rarr;</span></a>
-          <label class="registry-claim"><input type="checkbox" autocomplete="off" disabled> Already purchased</label>
+          <h2>Cuisinart Air Fryer Toaster Oven</h2>
+          <p>8-in-1, stainless steel</p>
+          <a class="registry-link" href="https://www.amazon.com/Cuisinart-Convection-Toaster-Options-Stainless/dp/B09HSWBTN4?colid=37RLP8T8QNT7Q&amp;coliid=I7298S7KIGDZK&amp;sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D" target="_blank" rel="noopener noreferrer">View on Amazon <span aria-hidden="true">&rarr;</span><span class="visually-hidden">: Cuisinart Air Fryer Toaster Oven (opens in a new tab)</span></a>
         </div>
       </article>
-      <article class="registry-card" data-gift="glasses">
-        <div class="registry-image">
-          <svg viewBox="0 0 300 240" role="img" aria-labelledby="glasses-title">
-            <title id="glasses-title">Illustration of clear drinking glasses</title>
-            <ellipse cx="150" cy="198" rx="83" ry="8" fill="#d9d2c2"/>
-            <g fill="#f9faf3" fill-opacity=".72" stroke="#9eaaa2" stroke-width="2">
-              <path d="M91 68h56l-4 108q-1 9-24 9t-24-9z"/>
-              <path d="M154 68h56l-4 108q-1 9-24 9t-24-9z"/>
-            </g>
-            <path d="M99 77l3 91M162 77l3 91" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round"/>
-          </svg>
-        </div>
+      <article class="registry-card">
+        <div class="registry-image"><img src="https://m.media-amazon.com/images/I/818cqLa7VWL._SR500,500_.jpg" alt="Henckels knife block set" loading="lazy" decoding="async"></div>
         <div class="registry-card-content">
-          <h2>IKEA 365+ Glasses</h2>
-          <p>Clear glass, set of 6</p>
-          <a class="registry-link" href="https://www.ikea.com/us/en/p/ikea-365-glass-clear-glass-60279711/" target="_blank" rel="noopener noreferrer" aria-label="Shop IKEA 365+ glasses at IKEA (opens in a new tab)">Shop at IKEA <span aria-hidden="true">&rarr;</span></a>
-          <label class="registry-claim"><input type="checkbox" autocomplete="off" disabled> Already purchased</label>
+          <h2>Henckels Knife Block Set</h2>
+          <p>15-piece stainless steel set</p>
+          <a class="registry-link" href="https://www.amazon.com/HENCKELS-Razor-Sharp-Engineered-Lightweight-Dishwasher/dp/B00GHX5HGG?colid=37RLP8T8QNT7Q&amp;coliid=I3H970HBORPOYL&amp;sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D" target="_blank" rel="noopener noreferrer">View on Amazon <span aria-hidden="true">&rarr;</span><span class="visually-hidden">: Henckels Knife Block Set (opens in a new tab)</span></a>
+        </div>
+      </article>
+      <article class="registry-card">
+        <div class="registry-image"><img src="https://m.media-amazon.com/images/I/71nkC2OC4RL._SR500,500_.jpg" alt="Nordic Ware baking sheets" loading="lazy" decoding="async"></div>
+        <div class="registry-card-content">
+          <h2>Nordic Ware Baking Sheets</h2>
+          <p>Three-piece aluminum set</p>
+          <a class="registry-link" href="https://www.amazon.com/Nordic-Ware-43174-Delight-Aluminum/dp/B079Q671Q5?colid=37RLP8T8QNT7Q&amp;coliid=I1R26M0GLKY42J&amp;sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D" target="_blank" rel="noopener noreferrer">View on Amazon <span aria-hidden="true">&rarr;</span><span class="visually-hidden">: Nordic Ware Baking Sheets (opens in a new tab)</span></a>
+        </div>
+      </article>
+      <article class="registry-card">
+        <div class="registry-image"><img src="https://m.media-amazon.com/images/I/61bYFMlNmAL._SR500,500_.jpg" alt="Henckels cookware set" loading="lazy" decoding="async"></div>
+        <div class="registry-card-content">
+          <h2>Henckels Cookware Set</h2>
+          <p>10-piece stainless steel set</p>
+          <a class="registry-link" href="https://www.amazon.com/HENCKELS-Clad-Cookware-Stainless-Steel/dp/B0BX76N7CH?colid=37RLP8T8QNT7Q&amp;coliid=I2DUJ8LR3X51PA&amp;sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D" target="_blank" rel="noopener noreferrer">View on Amazon <span aria-hidden="true">&rarr;</span><span class="visually-hidden">: Henckels Cookware Set (opens in a new tab)</span></a>
+        </div>
+      </article>
+      <article class="registry-card">
+        <div class="registry-image"><img src="https://m.media-amazon.com/images/I/61PeONKAGYL._SR500,500_.jpg" alt="Stainless steel flatware set" loading="lazy" decoding="async"></div>
+        <div class="registry-card-content">
+          <h2>Stainless Steel Flatware</h2>
+          <p>40-piece set for eight</p>
+          <a class="registry-link" href="https://www.amazon.com/KINGSTONE-Silverware-Stainless-Dishwasher-Restaurant/dp/B0CMCLD4K4?colid=37RLP8T8QNT7Q&amp;coliid=I3ACZYYRUHHC8Q&amp;sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D" target="_blank" rel="noopener noreferrer">View on Amazon <span aria-hidden="true">&rarr;</span><span class="visually-hidden">: Stainless Steel Flatware (opens in a new tab)</span></a>
+        </div>
+      </article>
+      <article class="registry-card">
+        <div class="registry-image"><img src="https://m.media-amazon.com/images/I/817e0BMObsL._SR500,500_.jpg" alt="Libbey drinking glasses" loading="lazy" decoding="async"></div>
+        <div class="registry-card-content">
+          <h2>Libbey Drinking Glasses</h2>
+          <p>16-piece tumbler and rocks set</p>
+          <a class="registry-link" href="https://www.amazon.com/Libbey-Ascent-16-Piece-Glass-Set/dp/B0767QGBVD?colid=37RLP8T8QNT7Q&amp;coliid=I2XM5V2IQDHPOJ&amp;sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D" target="_blank" rel="noopener noreferrer">View on Amazon <span aria-hidden="true">&rarr;</span><span class="visually-hidden">: Libbey Drinking Glasses (opens in a new tab)</span></a>
+        </div>
+      </article>
+      <article class="registry-card">
+        <div class="registry-image"><img src="https://m.media-amazon.com/images/I/71-RWqDucpL._SR500,500_.jpg" alt="Sage Linen Home cotton sheets" loading="lazy" decoding="async"></div>
+        <div class="registry-card-content">
+          <h2>Linen Home Cotton Sheets</h2>
+          <p>Full size, sage, four-piece set</p>
+          <a class="registry-link" href="https://www.amazon.com/Value-Cotton-Percale-Long-Staple-Compact/dp/B074177FGQ?colid=37RLP8T8QNT7Q&amp;coliid=IZRV9X85UJRLT&amp;sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D" target="_blank" rel="noopener noreferrer">View on Amazon <span aria-hidden="true">&rarr;</span><span class="visually-hidden">: Linen Home Cotton Sheets (opens in a new tab)</span></a>
+        </div>
+      </article>
+      <article class="registry-card">
+        <div class="registry-image"><img src="https://m.media-amazon.com/images/I/91WkrSrkVsL._SR500,500_.jpg" alt="Olive green Bedsure duvet cover set" loading="lazy" decoding="async"></div>
+        <div class="registry-card-content">
+          <h2>Bedsure Duvet Cover Set</h2>
+          <p>Queen size, olive green, three-piece set</p>
+          <a class="registry-link" href="https://www.amazon.com/Bedsure-Cotton-Duvet-Cover-Queen/dp/B0CMDCQP95?colid=37RLP8T8QNT7Q&amp;coliid=I2J4O13WWMDO2I&amp;sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D" target="_blank" rel="noopener noreferrer">View on Amazon <span aria-hidden="true">&rarr;</span><span class="visually-hidden">: Bedsure Duvet Cover Set (opens in a new tab)</span></a>
+        </div>
+      </article>
+      <article class="registry-card">
+        <div class="registry-image"><img src="https://m.media-amazon.com/images/I/817Jm733UCL._SR500,500_.jpg" alt="Stone Superior cotton towel set" loading="lazy" decoding="async"></div>
+        <div class="registry-card-content">
+          <h2>Superior Cotton Towel Set</h2>
+          <p>Six-piece set, stone</p>
+          <a class="registry-link" href="https://www.amazon.com/Superior-Egyptian-Essentials-Washcloths-Absorbent/dp/B0DQDPXFL1?colid=37RLP8T8QNT7Q&amp;coliid=IX4MJSSDWR27X&amp;sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D" target="_blank" rel="noopener noreferrer">View on Amazon <span aria-hidden="true">&rarr;</span><span class="visually-hidden">: Superior Cotton Towel Set (opens in a new tab)</span></a>
+        </div>
+      </article>
+      <article class="registry-card">
+        <div class="registry-image"><img src="https://m.media-amazon.com/images/I/61F4oZDirIL._SR500,500_.jpg" alt="Stainless steel kitchen utensils with wooden handles" loading="lazy" decoding="async"></div>
+        <div class="registry-card-content">
+          <h2>Stainless Steel Kitchen Utensils</h2>
+          <p>11-piece set with wooden handles</p>
+          <a class="registry-link" href="https://www.amazon.com/Stainless-Steel-Kitchen-Utensils-Set/dp/B0GKSGP4FR?colid=37RLP8T8QNT7Q&amp;coliid=I358KTRKC6Q06W&amp;sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D" target="_blank" rel="noopener noreferrer">View on Amazon <span aria-hidden="true">&rarr;</span><span class="visually-hidden">: Stainless Steel Kitchen Utensils (opens in a new tab)</span></a>
+        </div>
+      </article>
+      <article class="registry-card">
+        <div class="registry-image"><img src="https://m.media-amazon.com/images/I/81JKMd0d1HL._SR500,500_.jpg" alt="White wooden platform bed frame" loading="lazy" decoding="async"></div>
+        <div class="registry-card-content">
+          <h2>Wooden Platform Bed Frame</h2>
+          <p>Queen size, white</p>
+          <a class="registry-link" href="https://www.amazon.com/DGSPVCT-Tall-Panel-Headboard-Mid-Century-Minimalist/dp/B0HLKQGV8Y?colid=37RLP8T8QNT7Q&amp;coliid=I3S28H4BU1K15G&amp;sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D" target="_blank" rel="noopener noreferrer">View on Amazon <span aria-hidden="true">&rarr;</span><span class="visually-hidden">: Wooden Platform Bed Frame (opens in a new tab)</span></a>
+        </div>
+      </article>
+      <article class="registry-card">
+        <div class="registry-image"><img src="https://m.media-amazon.com/images/I/81YHc3gZvAL._SR500,500_.jpg" alt="Gold DUMOS arched floor mirror" loading="lazy" decoding="async"></div>
+        <div class="registry-card-content">
+          <h2>DUMOS Arched Floor Mirror</h2>
+          <p>Full-length, gold frame</p>
+          <a class="registry-link" href="https://www.amazon.com/DUMOS-Shatterproof-Tempered-Aluminum-Standing/dp/B0HLDTP82H?colid=37RLP8T8QNT7Q&amp;coliid=I1550E7Q0MNTXE&amp;sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D" target="_blank" rel="noopener noreferrer">View on Amazon <span aria-hidden="true">&rarr;</span><span class="visually-hidden">: DUMOS Arched Floor Mirror (opens in a new tab)</span></a>
+        </div>
+      </article>
+      <article class="registry-card">
+        <div class="registry-image"><img src="https://m.media-amazon.com/images/I/910E46RgJsL._SR500,500_.jpg" alt="Brown front door mat" loading="lazy" decoding="async"></div>
+        <div class="registry-card-content">
+          <h2>Front Door Mat</h2>
+          <p>Brown, 24 by 35 inches</p>
+          <a class="registry-link" href="https://www.amazon.com/QiCaiJia-Entrance-Low-Profile-Resistant-Absorbent/dp/B0FHKNHNSG?colid=37RLP8T8QNT7Q&amp;coliid=I3AJIYEIZEQZ1D&amp;sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D" target="_blank" rel="noopener noreferrer">View on Amazon <span aria-hidden="true">&rarr;</span><span class="visually-hidden">: Front Door Mat (opens in a new tab)</span></a>
         </div>
       </article>
     </div>
