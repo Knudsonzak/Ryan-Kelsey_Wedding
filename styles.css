@@ -23,7 +23,7 @@ a { color: inherit; }
 .site-header nav a:hover::after, .site-header nav a:focus-visible::after { transform: scaleX(1); }
 .photo-banner { display: grid; grid-template-columns: 2fr 1fr; grid-template-rows: minmax(0, 1fr); max-width: 1800px; height: clamp(310px, calc(55vw + 30px), 760px); margin: 0 auto; background: #353535; }
 .photo { display: block; min-width: 0; min-height: 0; width: 100%; height: 100%; object-fit: cover; }
-.photo-main { object-position: 45% top; }
+.photo-main { object-position: 50% 28%; }
 .announcement { --corner-size: min(30vw, 400px); --frame-horizontal: calc(6px + min(3.28125vw, 43.75px)); --frame-vertical: calc(6px + min(2.625vw, 35px)); --vine-size: min(7.5vw, 100px); position: relative; text-align: center; padding: max(68px, calc(18px + min(3.28125vw, 43.75px) + min(3.75vw, 50px))) 20px max(80px, calc(18px + min(3.28125vw, 43.75px) + min(3.75vw, 50px))); }
 .announcement::before, .announcement::after { content: ""; position: absolute; width: var(--corner-size); aspect-ratio: 1; background: url("Images/floral-corner.svg") center / contain no-repeat; opacity: .7; pointer-events: none; }
 .announcement::before { top: 6px; left: 6px; transform: scaleX(-1); }
@@ -47,6 +47,10 @@ a { color: inherit; }
 .rsvp-button:hover, .rsvp-button:focus-visible { background: #304539; border-color: #304539; color: #fff; }
 .rsvp-button:disabled { cursor: not-allowed; }
 .rsvp-note { margin: 8px 0 0; font-size: 14px; }
+.rsvp-frame { max-width: 820px; margin: 40px auto 0; padding: 8px; border: 1px solid #dcd7c7; background: #fffdf4; box-shadow: 0 12px 30px rgba(48, 69, 57, .08); }
+.rsvp-frame iframe { display: block; width: 100%; height: clamp(600px, 85vh, 900px); border: 0; background: #fff; }
+.rsvp-frame-note { margin: 18px 0 0; font-size: 17px; line-height: 1.5; }
+.rsvp-frame-note a { text-decoration-color: #d99aab; text-underline-offset: .2em; }
 .page-content { max-width: 1000px; margin: 0 auto; padding: 80px 24px 120px; text-align: center; }
 .page-content h1 { margin: 0; font-size: clamp(44px, 6vw, 64px); font-weight: 300; letter-spacing: .04em; }
 .page-intro { margin: 24px auto 0; max-width: 560px; font-size: 21px; line-height: 1.6; }
@@ -108,6 +112,7 @@ a { color: inherit; }
   .announcement h1 { font-size: 52px; }
   .wedding-date { margin-top: 40px; }
   .page-content { padding: 55px 20px 80px; }
+  .rsvp-frame { margin: 32px -20px 0; padding: 0; border: 0; box-shadow: none; }
   .registry-grid { grid-template-columns: 1fr; max-width: 400px; margin: 40px auto 0; }
   .gallery-page { padding: 40px 16px 64px; }
   .gallery-kicker { margin-bottom: 16px; line-height: 1.6; }
@@ -117,10 +122,10 @@ a { color: inherit; }
   .gallery-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; margin-top: 16px; }
   .gallery-card { display: block; margin: 0; }
   .gallery-card img { height: auto; aspect-ratio: 3 / 4; object-fit: cover; }
-  /* First, last, and the two landscape photos span both columns so no row is left half empty. */
-  .gallery-card:first-child, .gallery-card:nth-child(n+10) { grid-column: 1 / -1; }
-  .gallery-card:first-child img, .gallery-card:last-child img { aspect-ratio: 4 / 5; }
-  .gallery-card:nth-child(10) img, .gallery-card:nth-child(11) img { aspect-ratio: 3 / 2; }
+  /* First and the two landscape photos span both columns so no row is left half empty. */
+  .gallery-card:first-child, .gallery-card-landscape { grid-column: 1 / -1; }
+  .gallery-card:first-child img { aspect-ratio: 4 / 5; }
+  .gallery-card-landscape img { aspect-ratio: 3 / 2; }
   .gallery-signoff { margin-top: 32px; font-size: 22px; }
 }
 @media (prefers-reduced-motion: reduce) {
